@@ -1,15 +1,6 @@
 ---
 name: walk-on-a-slide-side
-description: >
-  The full pipeline for building a slide deck from raw material. It cleans
-  the content, structures the argument, constructs a Müller-Brockmann
-  design system, then renders the deck as Marp HTML, PDF, or PPTX. USE
-  THIS whenever the user asks to make, build, or design a presentation,
-  slide deck, pitch deck, keynote, talk deck, or “slides from these
-  notes”, or invokes /walk-on-a-slide-side. It runs all four stages in
-  order and asks which output format to render. If the content is still a
-  loose idea, it hands off to the for-tee-too skill first. All prose in
-  the deck goes through the typography skill.
+description: "Full slide-deck pipeline: clean content, structure argument, apply Muller-Brockmann grid, render Marp HTML, PDF, or PPTX. Use on /walk-on-a-slide-side or any presentation, pitch deck, keynote, or \"slides from notes\" request."
 ---
 
 # walk-on-a-slide-side
@@ -29,6 +20,16 @@ stages, run in order:
 Each stage produces a file the next stage reads. A stage can be re-run
 without redoing the ones before it. Do not skip forward. A deck designed
 before its spine exists is a deck you rebuild.
+
+## Required methodology
+
+Before Stage 1, load the installed `typography` skill (Tardis Type) and its
+`references/editorial-and-cognitive-methods.md`: Editing, Screen reading and
+interaction, and Presentations. Resolve this path within that skill's root,
+not this repository. If missing, obtain the dependency before drafting.
+Project development and negotiation also require
+[the canonical twelve-point Project Intro Plan](references/frameworks/project-intro.md).
+Apply the methodology during every rendered-slide review in Stage 4.
 
 ## Language
 
