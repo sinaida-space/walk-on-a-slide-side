@@ -140,7 +140,7 @@ Sinaida Krivchenko is a new media artist based in Prague, working in&nbsp;intera
 applications. Background in biomedical engineering and IT project
 management, including General&nbsp;Electric’s IT Leadership Program.
 
-[sinaida.eu](https://sinaida.eu)
+[sinaida.eu](https://sinaida.eu/) · [@theswansarenotwhattheyseem](https://www.instagram.com/theswansarenotwhattheyseem/)
 
 ## License
 
