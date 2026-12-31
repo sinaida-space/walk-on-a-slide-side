@@ -126,7 +126,7 @@ over a deck it has not looked at.
 ## Typography
 
 Every line of prose in the deck goes through
-[Tardis&nbsp;Type](https://github.com/sinaida-space/tardis_type), the
+[Sintype](https://github.com/sinaida-space/sintype), the
 typography skill: non-breaking spaces, correct glyphs, no em-dash
 standing in for syntax, no “not A, but B”. Verify with:
 

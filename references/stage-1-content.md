@@ -76,7 +76,7 @@ Verify:
 python3 ~/.claude/skills/typography/scripts/typocheck.py content.md
 ```
 
-Reference: https://github.com/sinaida-space/tardis_type (local: the
+Reference: https://github.com/sinaida-space/sintype (local: the
 `typography` skill).
 
 ## Output
