@@ -44,7 +44,7 @@ not ready to present.
 
 Use all twelve points in project development and negotiation. For cold first
 contact, use the short recipient-task, offer, competence and next-step form
-in Tardis Type's `references/editorial-and-cognitive-methods.md`.
+in Sintype's `references/editorial-and-cognitive-methods.md`.
 Describe the future state in point 2 as expected until validated. In points
 4, 7 and 11 distinguish goals, estimates and measured results, with sources
 and measurement context. Mark unknowns explicitly. Market and commercial

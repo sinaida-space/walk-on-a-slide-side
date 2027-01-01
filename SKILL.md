@@ -23,7 +23,7 @@ before its spine exists is a deck you rebuild.
 
 ## Required methodology
 
-Before Stage 1, load the installed `typography` skill (Tardis Type) and its
+Before Stage 1, load the installed `typography` skill (Sintype) and its
 `references/editorial-and-cognitive-methods.md`: Editing, Screen reading and
 interaction, and Presentations. Resolve this path within that skill's root,
 not this repository. If missing, obtain the dependency before drafting.
@@ -82,7 +82,7 @@ ordered by the chosen framework. This is not slides yet.
 
 All prose is written through the `typography` skill from the first draft:
 non-breaking spaces, correct glyphs, no em-dash rhetoric, no “not A but
-B”. Reference: https://github.com/sinaida-space/tardis_type (local: the
+B”. Reference: https://github.com/sinaida-space/sintype (local: the
 `typography` skill). Verify with
 `python3 ~/.claude/skills/typography/scripts/typocheck.py content.md`.
 
